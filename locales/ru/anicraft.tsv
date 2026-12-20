@@ -2635,3 +2635,563 @@ right channel	R	П
 @plural	{pair} has a contrast of {ratio}:1; it needs {needs}:1. {n} more pair is too low.|{pair} has a contrast of {ratio}:1; it needs {needs}:1. {n} more pairs are too low.	{pair}: контраст {ratio}:1, нужен {needs}:1. Ещё {n} пара с контрастом ниже нужного.|{pair}: контраст {ratio}:1, нужен {needs}:1. Ещё {n} пары с контрастом ниже нужного.|{pair}: контраст {ratio}:1, нужен {needs}:1. Ещё {n} пар с контрастом ниже нужного.
 @plural	{properties} · {n} key frame|{properties} · {n} key frames	{properties} · {n} ключевой кадр|{properties} · {n} ключевых кадра|{properties} · {n} ключевых кадров
 @plural	{what} · {n} element selected|{what} · {n} elements selected	{what} · выбран {n} элемент|{what} · выбрано {n} элемента|{what} · выбрано {n} элементов
+
+# Strings AniCraft added after this catalog was first written (anicraft@08ab8e5).
+	 px/turn	 пикс./оборот
+	(missing)	(отсутствует)
+	A column of a data table drives one of this instance's properties, frame by frame	Столбец таблицы данных управляет одним из свойств этого экземпляра покадрово
+	A layer's colour effect, blend mode and filters are in Properties, under Layer effects.	Цветовой эффект слоя, режим наложения и фильтры — в свойствах, в разделе «Эффекты слоя».
+	A locked guide layer under the layer you are on shows the video for {frames} frames from frame {from}. Nothing is added to the document but the file's name; frames are read as you go and kept within {memory}.	Заблокированный направляющий слой под текущим слоем показывает видео на {frames} кадров с кадра {from}. В документ добавляется только имя файла; кадры читаются по ходу и хранятся в пределах {memory}.
+	A locked guide layer under your artwork shows the video as you scrub and play. The video stays a file on this computer and is never in the movie or an export	Заблокированный направляющий слой под вашей графикой показывает видео при перемотке и воспроизведении. Видео остаётся файлом на этом компьютере и никогда не попадает в ролик или экспорт
+	A movie clip or button plays its own timeline, so its first frame has no effect. Set the instance's symbol Type to Graphic in Properties to pose it frame by frame.	Клип или кнопка проигрывают свою шкалу времени, поэтому их первый кадр ни на что не влияет. Задайте символу экземпляра тип «Графика» в свойствах, чтобы ставить позы покадрово.
+	A name is one layer's: open Layer Properties with one layer selected to rename it	Имя принадлежит одному слою: откройте свойства слоя с одним выделенным слоем, чтобы переименовать его
+	A negative radius turns the corner inwards.	Отрицательный радиус выворачивает угол внутрь.
+	A pick makes a keyframe at the playhead first, so the frames before keep what they showed (lip-sync, pose to pose)	Выбор сначала создаёт ключевой кадр на указателе воспроизведения, чтобы предыдущие кадры сохранили то, что показывали (синхронизация губ, поза к позе)
+	A primitive is always a drawing object. Its options stay editable here after it is drawn, until its outline is reshaped by hand.	Примитив всегда является объектом рисования. Его параметры можно править здесь и после рисования, пока его контур не изменён вручную.
+	A whole, closed oval with no hole.	Целый замкнутый овал без отверстия.
+	AI agents	ИИ-агенты
+	AI agents can edit this document while you let them (Preferences › Agents, or the ArtCraft Launcher's Settings › AI agents with the suite's AI-MCP flag). Their edits appear here at once and undo like your own. Only programs on this computer can connect.	ИИ-агенты могут править этот документ, пока вы это разрешаете («Настройки › Агенты» или «Настройки › ИИ-агенты» в ArtCraft Launcher с флагом AI-MCP пакета). Их правки появляются здесь сразу и отменяются как ваши. Подключаться могут только программы на этом компьютере.
+	AI agents can't connect	ИИ-агенты не могут подключиться
+	AI agents on	ИИ-агенты включены
+	AI agents on this computer can edit the window you have open: add anicraft-cli mcp to your MCP client. Their edits appear here at once and undo like your own, and they open and save files only in the agent folders.	ИИ-агенты на этом компьютере могут править открытое окно: добавьте anicraft-cli mcp в свой MCP-клиент. Их правки появляются здесь сразу и отменяются как ваши, а файлы они открывают и сохраняют только в папках агентов.
+	About AniCraft Nightly	О программе AniCraft Nightly
+	Accumulate	Накопление
+	Add Reference Layer	Добавить опорный слой
+	Add a set of characters to embed	Добавить набор встраиваемых символов
+	Add array stop	Добавить точку массива
+	Add change event	Добавить событие изменения
+	Added after scaling. The result is the property: pixels, percent, degrees or a frame counted from 0	Прибавляется после масштабирования. Результат — значение свойства: пиксели, проценты, градусы или кадр со счётом от 0
+	Advanced Smooth	Расширенное сглаживание
+	Advanced Smooth…	Расширенное сглаживание…
+	Advanced Straighten	Расширенное выпрямление
+	Advanced Straighten…	Расширенное выпрямление…
+	Agents	Агенты
+	Align Panel	Панель «Выравнивание»
+	All frames	Все кадры
+	All of it	Всё целиком
+	Along Path	Вдоль траектории
+	AniCraft Nightly could not record its session health in its profile. You can still edit, but an abnormal exit is not noticed.	AniCraft Nightly не смог записать состояние сеанса в свой профиль. Править можно, но аварийный выход не будет замечен.
+	AniCraft Nightly is updated by ArtCraft Launcher. Change its version there.	AniCraft Nightly обновляется через ArtCraft Launcher. Меняйте версию там.
+	AniCraft has no settings folder.	У AniCraft нет папки настроек.
+	AniCraft opens .anicraft, .fla and .xfl documents and Lottie animations, and imports SVG drawings, PNG, JPEG, BMP, WebP and GIF images, and WAV, Ogg and MP3 sounds	AniCraft открывает документы .anicraft, .fla и .xfl и анимации Lottie, импортирует рисунки SVG, изображения PNG, JPEG, BMP, WebP и GIF, звуки WAV, Ogg и MP3
+	AniCraft reads video with ffmpeg, which is not on this computer: install it from ffmpeg.org.	AniCraft читает видео через ffmpeg, которого нет на этом компьютере: установите его с ffmpeg.org.
+	AniCraft reads video with the ffmpeg on this computer and holds no video decoder of its own. ffmpeg is free: install it from ffmpeg.org (or with your system's package manager), then import again.	AniCraft читает видео через ffmpeg на этом компьютере и не имеет собственного видеодекодера. ffmpeg бесплатен: установите его с ffmpeg.org (или через менеджер пакетов системы), затем импортируйте снова.
+	Animation Type	Тип анимации
+	Animation settings appear on Commit.	Параметры анимации появляются при применении.
+	Apply Array and Quit	Применить массив и выйти
+	Apply the Array to your document or discard the preview before quitting.	Перед выходом примените массив к документу или отбросьте предпросмотр.
+	Apply to	Применить к
+	Areas of colour smaller than this many pixels join their neighbour	Цветовые области меньше этого числа пикселей сливаются с соседней
+	Array	Массив
+	Array Panel	Панель «Массив»
+	Array edit	Правка массива
+	Array preview	Предпросмотр массива
+	Array stop position	Положение точки массива
+	Array stop properties	Свойства точки массива
+	Array stop {stop} of {count} at {at}%, alpha {alpha}%	Точка массива {stop} из {count} на {at}%, альфа {alpha}%
+	Array type	Тип массива
+	Array: add a property stop	Массив: добавить точку свойства
+	Available when the source has a filter.	Доступно, когда у источника есть фильтр.
+	Bake Data to Keyframes	Запечь данные в ключевые кадры
+	Bake to Keyframes	Запечь в ключевые кадры
+	Between	Между
+	Between rows	Между строками
+	Between two rows: Linear goes straight from one value to the next; Step holds each row's value until the next row	Между двумя строками: «Линейно» идёт прямо от одного значения к следующему; «Ступенька» держит значение строки до следующей
+	Bind to Data	Связать с данными
+	Bind to Data…	Связать с данными…
+	Bindings still read columns that are gone: {names}.	Связи всё ещё читают удалённые столбцы: {names}.
+	Bottom corners	Нижние углы
+	Bottom-left corner radius	Радиус левого нижнего угла
+	Bottom-right corner radius	Радиус правого нижнего угла
+	Break Apart Symbol to Layers	Разложить символ по слоям
+	Built from commit {commit}	Собрано из коммита {commit}
+	Centre Drift	Дрейф центра
+	Centre Drift X	Дрейф центра X
+	Centre Drift Y	Дрейф центра Y
+	Centre X	Центр X
+	Centre Y	Центр Y
+	Characters to embed	Встраиваемые символы
+	Choose a tool	Выберите инструмент
+	Choose the video file again: where it moved to, or another video	Выберите видеофайл снова: туда, куда он переместился, или другое видео
+	Classic Tween	Классическая анимация
+	Click a shape to show its points; on a merged drawing, the points of everything connected to it. Drag points or handles to reshape (a shared point moves every shape that has it; a smooth point's handles stay in line, Alt moves one alone); Alt-drag an anchor to pull out curve handles; drag a line or fill to move everything connected. Shift adds to the point selection, drag on empty space to marquee points, arrow keys nudge them. Double-click an edge to add a point, Delete removes points, and right-click makes a point smooth or a corner. A motion path's points edit the same way (its ends stay), and so does the path of text on a path (the text follows).	Щёлкните по фигуре, чтобы показать её точки; на объединённом рисунке — точки всего, что с ней связано. Тяните точки или ручки, чтобы менять форму (общая точка двигает все фигуры, где она есть; ручки гладкой точки остаются на одной линии, Alt двигает одну); Alt-перетаскивание опорной точки вытягивает ручки кривой; тяните линию или заливку, чтобы сдвинуть всё связанное. Shift добавляет к выделению точек, протягивание по пустому месту выделяет точки рамкой, стрелки сдвигают их. Двойной щелчок по краю добавляет точку, Delete удаляет точки, правый щелчок делает точку гладкой или угловой. Точки траектории движения правятся так же (её концы остаются на месте), как и траектория текста на контуре (текст следует за ней).
+	Click an area of colour in a bitmap that has been broken apart (Modify › Break Apart) to select it.	Щёлкните по цветовой области растра, разделённого на части («Изменить › Разделить»), чтобы выделить её.
+	Click to add a property stop. Drag a stop to move it, or off the track to remove it. With a stop focused, the arrow keys move it and Delete removes it.	Щёлкните, чтобы добавить точку свойства. Тяните точку, чтобы сдвинуть её, или за дорожку, чтобы удалить. Когда точка в фокусе, стрелки двигают её, а Delete удаляет.
+	Click to place each corner of a straight-sided area. Double-click, press Enter or click the first corner to close it and fill it with the current colour; Backspace takes the last corner back, Esc cancels.	Щёлкайте, чтобы ставить углы области с прямыми сторонами. Двойной щелчок, Enter или щелчок по первому углу замыкают её и заливают текущим цветом; Backspace убирает последний угол, Esc отменяет.
+	Click to place each corner of a straight-sided area. Double-click, press Enter or click the first corner to close it; Backspace takes the last corner back, Esc cancels.	Щёлкайте, чтобы ставить углы области с прямыми сторонами. Двойной щелчок, Enter или щелчок по первому углу замыкают её; Backspace убирает последний угол, Esc отменяет.
+	Clockwise from three o'clock. Equal start and end angles draw the whole oval.	По часовой стрелке от трёх часов. Равные начальный и конечный углы рисуют весь овал.
+	Close path	Замкнуть контур
+	Colour Panel	Панель «Цвет»
+	Colour threshold	Порог цвета
+	Column	Столбец
+	Column Spacing (X)	Интервал столбцов (X)
+	Column X Offset	Смещение столбца по X
+	Column Y Offset	Смещение столбца по Y
+	Column offset Every N	Смещение столбца каждые N
+	Commit	Применить
+	Commit As	Применить как
+	Commit or cancel the Array preview first.	Сначала примените или отмените предпросмотр массива.
+	Convert Layers to Symbol	Преобразовать слои в символ
+	Convert to Bitmap	Преобразовать в растр
+	Convert to Frame-by-Frame Animation	Преобразовать в покадровую анимацию
+	Converted to {kind} “{name}” and created a motion tween — {undo} to undo	Преобразовано в {kind} «{name}» и создана анимация движения — {undo}, чтобы отменить
+	Corner threshold	Порог угла
+	Create Animation	Создать анимацию
+	Create Array	Создать массив
+	Create New Symbol	Создать новый символ
+	Create Object	Создать объект
+	Create Timeline Animation	Создать анимацию на шкале времени
+	Create Unique Symbols	Создать уникальные символы
+	Create keyframe	Создать ключевой кадр
+	Created symbol “{name}” — {undo} to undo	Создан символ «{name}» — {undo}, чтобы отменить
+	Current frame: click to type the frame to go to, or drag to scrub	Текущий кадр: щёлкните, чтобы ввести кадр для перехода, или тяните для перемотки
+	Curve fit	Подгонка кривой
+	Cut the sound at the playhead into two keyframes, each with its own sound settings	Разрезать звук на указателе воспроизведения на два ключевых кадра, каждый со своими параметрами звука
+	Data Binding	Связь с данными
+	Data Bindings	Связи с данными
+	Data Table	Таблица данных
+	Data Table Values	Значения таблицы данных
+	Data Tables	Таблицы данных
+	Data table	Таблица данных
+	Data table (CSV, TSV or JSON)	Таблица данных (CSV, TSV или JSON)
+	Data table · {rows} × {columns}	Таблица данных · {rows} × {columns}
+	Delete Data Table	Удалить таблицу данных
+	Dim Stage	Затемнить сцену
+	Discard Array and Quit	Отбросить массив и выйти
+	Distribute to Keyframes	Распределить по ключевым кадрам
+	Distribute to Layers	Распределить по слоям
+	Distribution	Распределение
+	Do something each time the viewer types in this field	Выполнять действие каждый раз, когда зритель вводит текст в это поле
+	Drag a corner to reshape the selection (Shift tapers it), or a side's handle to move the side.	Тяните угол, чтобы изменить форму выделения (Shift сужает его), или ручку стороны, чтобы сдвинуть сторону.
+	Drag a freehand loop round an area: when you let go, the area fills with the current colour, in the Brush's paint mode.	Обведите область петлёй от руки: когда отпустите, область зальётся текущим цветом в режиме рисования «Кисти».
+	Drag a freehand loop round what to select.	Обведите петлёй от руки то, что нужно выделить.
+	Drag a freehand loop to select the parts of raw shapes inside it and objects wholly inside it. Shift adds to the selection, Esc cancels. The options change the mode: Polygon selects a straight-sided area from clicked corners, Magic Wand an area of colour in a broken-apart bitmap.	Обведите петлёй от руки, чтобы выделить части простых фигур внутри неё и объекты, целиком попавшие внутрь. Shift добавляет к выделению, Esc отменяет. Параметры меняют режим: «Многоугольник» выделяет область с прямыми сторонами по щелчкам углов, «Волшебная палочка» — цветовую область в разделённом растре.
+	Drag a handle to scale (Shift keeps proportions, Alt scales from the centre), a line between handles to skew (Alt skews about the centre), just outside a corner to rotate (Shift snaps 15°, Alt rotates about the opposite corner), inside to move.	Тяните ручку, чтобы масштабировать (Shift сохраняет пропорции, Alt масштабирует от центра), линию между ручками — чтобы наклонить (Alt наклоняет относительно центра), чуть снаружи угла — чтобы повернуть (Shift — шаг 15°, Alt поворачивает вокруг противоположного угла), внутри — чтобы сдвинуть.
+	Drag the path's points to reshape it; the text follows.	Тяните точки траектории, чтобы менять её форму; текст следует за ней.
+	Drag to draw a rectangle whose corner radii stay editable in Properties after it is drawn. Shift draws a square, Alt draws from the centre.	Тяните, чтобы нарисовать прямоугольник, радиусы углов которого можно править в свойствах и после рисования. Shift рисует квадрат, Alt — от центра.
+	Drag to draw a rectangle. Shift draws a square, Alt draws from the centre.	Тяните, чтобы нарисовать прямоугольник. Shift рисует квадрат, Alt — от центра.
+	Drag to draw an oval whose start angle, end angle and inner radius stay editable in Properties after it is drawn. Shift draws a circle, Alt draws from the centre.	Тяните, чтобы нарисовать овал, начальный и конечный углы и внутренний радиус которого можно править в свойствах и после рисования. Shift рисует круг, Alt — от центра.
+	Drag to draw an oval. Shift draws a circle, Alt draws from the centre.	Тяните, чтобы нарисовать овал. Shift рисует круг, Alt — от центра.
+	Drift	Дрейф
+	Duration (frames)	Длительность (кадры)
+	Duration (seconds)	Длительность (секунды)
+	Earlier	Раньше
+	Earlier frames	Ранние кадры
+	Easing mode	Режим плавности
+	Edit Envelope: the volume of each channel over the sound's time, and its in and out points	Править огибающую: громкость каждого канала по времени звука, а также точки входа и выхода
+	Edit Envelope…	Править огибающую…
+	Edit Path	Править траекторию
+	Effects apply to layers that draw artwork: a folder, the camera, a mask or a guide layer takes none.	Эффекты применяются к слоям с графикой: папка, камера, маска или направляющий слой их не принимают.
+	Embed characters	Встроить символы
+	Embed nothing: the page draws changed text with the browser's fonts	Ничего не встраивать: страница рисует изменённый текст шрифтами браузера
+	End	Конец
+	End X	Конец X
+	End Y	Конец Y
+	End angle	Конечный угол
+	Erase with the Brush tool's size, shape, angle and roundness; changing the size with either tool changes both	Стирать с размером, формой, углом и округлостью инструмента «Кисть»; изменение размера в любом из инструментов меняет оба
+	Every N	Каждые N
+	Every property of this instance is bound already: change them under Data in Properties.	Все свойства этого экземпляра уже связаны: меняйте их в разделе «Данные» свойств.
+	Export SVG Sequence…	Экспорт последовательности SVG…
+	Export SVG sequence to folder	Экспорт последовательности SVG в папку
+	Exported {path} to your downloads	{path} экспортирован в загрузки
+	Few corners	Мало углов
+	Fill alpha	Альфа заливки
+	Fill alpha: 0 % is clear, 100 % opaque	Альфа заливки: 0 % — прозрачно, 100 % — непрозрачно
+	Finish the current edit before starting an array.	Завершите текущую правку, прежде чем начинать массив.
+	First frame of the span	Первый кадр отрезка
+	First key of the span	Первый ключ отрезка
+	Flip on Reverse	Отражать при обратном ходе
+	Float	Плавающая
+	Fold {filter}	Свернуть {filter}
+	Frame Colour Effect	Цветовой эффект кадра
+	Frame Effects	Эффекты кадра
+	Frame Picker	Выбор кадра
+	Frame Picker Panel	Панель «Выбор кадра»
+	Frame rate: click to type frames per second, or drag	Частота кадров: щёлкните, чтобы ввести кадры в секунду, или тяните
+	Frame shown	Показываемый кадр
+	Frame step	Шаг кадров
+	Frame {n}	Кадр {n}
+	Frame {n}: {label}	Кадр {n}: {label}
+	Frames as pictures in a grid	Кадры как картинки сеткой
+	Frames in the document	Кадров в документе
+	Frames in the span	Кадров в отрезке
+	Frames read	Прочитано кадров
+	Frames shown each second	Кадров в секунду
+	Frames to show	Показывать кадры
+	From {file}	Из {file}
+	Get Layer Effects	Взять эффекты слоя
+	Grid registration points stay evenly spaced.	Точки регистрации сетки остаются на равном расстоянии.
+	HTML canvas	HTML Canvas
+	Handles can't be pulled out of a point where more than two lines meet.	Из точки, где сходятся больше двух линий, нельзя вытянуть ручки.
+	Hide Array Handles	Скрыть ручки массива
+	Hide Edges	Скрыть края
+	Hide Panels	Скрыть панели
+	Hide Panels / Show Panels	Скрыть / показать панели
+	Higher values drop more points and allow curves to move slightly further from the original	Чем больше значение, тем больше точек отбрасывается и тем дальше кривые могут отходить от оригинала
+	History Panel	Панель «История»
+	Hold Keyframes	Удерживать ключевые кадры
+	Hold or open the tool menu for more tools.	Удерживайте или откройте меню инструмента, чтобы увидеть больше инструментов.
+	How closely the outlines follow the pixels: Pixels follows them exactly, Very Smooth rounds them most	Насколько точно контуры следуют пикселям: «Пиксели» — точно, «Очень гладко» — сильнее всего скругляет
+	How closely the selection's edge follows the pixels: Pixels follows every one, Smooth evens out stair steps.	Насколько точно край выделения следует пикселям: «Пиксели» — за каждым, «Гладко» — сглаживает ступеньки.
+	How far a pixel's colour may be from the clicked pixel's and still be selected with it: 0 takes only the same colour, 200 nearly any.	Насколько цвет пикселя может отличаться от цвета щёлкнутого, чтобы выделиться вместе с ним: 0 — только тот же цвет, 200 — почти любой.
+	How many frames the span has. Before it the instance shows the first frame's value, after it the last's	Сколько кадров в отрезке. До него экземпляр показывает значение первого кадра, после — последнего
+	How rows are looked up: by row number (a row per frame), or by a column such as an age, a depth or a time	Как ищутся строки: по номеру строки (строка на кадр) или по столбцу, например возрасту, глубине или времени
+	Import Again…	Импортировать снова…
+	Import Data Table…	Импорт таблицы данных…
+	Import Video	Импорт видео
+	Import Video…	Импорт видео…
+	Import a data table (CSV, TSV or JSON)	Импорт таблицы данных (CSV, TSV или JSON)
+	Import as	Импортировать как
+	Import cancelled. Nothing was changed.	Импорт отменён. Ничего не изменено.
+	Import the sound track	Импортировать звуковую дорожку
+	Import to library (WAV, OGG or MP3 sound; PNG, JPEG, BMP, WebP or GIF image)	Импорт в библиотеку (звук WAV, OGG или MP3; изображение PNG, JPEG, BMP, WebP или GIF)
+	Import to stage (SVG, PNG, JPEG, BMP, WebP, GIF or PSD; WAV, OGG or MP3 onto a new layer)	Импорт на сцену (SVG, PNG, JPEG, BMP, WebP, GIF или PSD; WAV, OGG или MP3 — на новый слой)
+	Import video (frames in the document, or a reference layer for tracing)	Импорт видео (кадры в документ или опорный слой для обводки)
+	Imported	Импортировано
+	Imported from {path}. Saving makes a new AniCraft document; the original is never changed.	Импортировано из {path}. При сохранении создаётся новый документ AniCraft; оригинал никогда не меняется.
+	Importing Video	Импорт видео
+	Importing video runs ffmpeg, which a web browser can't start: use the desktop app, or import the frames as PNG images	Импорт видео запускает ffmpeg, а браузер не может его запустить: используйте настольное приложение или импортируйте кадры как изображения PNG
+	In point	Точка входа
+	In point · drag to cut the start of the sound	Точка входа · тяните, чтобы обрезать начало звука
+	In point: the sound starts {time} in	Точка входа: звук начинается с {time}
+	Inner radius	Внутренний радиус
+	Input text (unnamed)	Поле ввода (без имени)
+	Input text “{name}”	Поле ввода «{name}»
+	Instances	Экземпляры
+	Keep Editing	Продолжить правку
+	Keep Settings	Оставить настройки
+	Keep simplifying until the point count stops dropping	Упрощать, пока число точек не перестанет уменьшаться
+	Key	Ключ
+	Key column	Ключевой столбец
+	Keyframes only	Только ключевые кадры
+	Keys	Ключи
+	Largest size	Наибольший размер
+	Largest size (pixels)	Наибольший размер (пиксели)
+	Lasso Fill	Заливка лассо
+	Lasso Selection	Выделение лассо
+	Last key of the span	Последний ключ отрезка
+	Later frames	Поздние кадры
+	Layer Colour Effect	Цветовой эффект слоя
+	Layer Depth Panel	Панель «Глубина слоёв»
+	Layer Effects	Эффекты слоя
+	Layer effects	Эффекты слоя
+	Length (seconds, 0 for all)	Длина (секунды, 0 — всё)
+	Let AI agents use this window	Разрешить ИИ-агентам использовать это окно
+	Let AI agents use this window could not be saved: {reason}	Не удалось сохранить «Разрешить ИИ-агентам использовать это окно»: {reason}
+	Library Panel	Панель «Библиотека»
+	List Symbol Frames	Список кадров символа
+	Lock row and column counts	Зафиксировать число строк и столбцов
+	Lock spacing	Зафиксировать интервал
+	Looping of the selected instance	Повтор выделенного экземпляра
+	Lowercase (a–z)	Строчные (a–z)
+	Magic Wand	Волшебная палочка
+	Magic Wand Selection	Выделение волшебной палочкой
+	Magic Wand: the area's edge is very detailed, so it was evened out to within {px} bitmap pixels to select it.	Волшебная палочка: край области очень детальный, поэтому для выделения он сглажен с точностью до {px} пикселей растра.
+	Makes nearly straight segments into lines and flattens gentle curves; a higher strength straightens more.	Превращает почти прямые сегменты в линии и спрямляет пологие кривые; чем больше сила, тем сильнее выпрямление.
+	Many corners	Много углов
+	Marquee Takes Touched Objects	Рамка захватывает задетые объекты
+	Mask made and locked. Unlock the mask layer to see its edge and reshape it.	Маска создана и заблокирована. Разблокируйте слой маски, чтобы видеть и менять её край.
+	Match Brush tip	Как кончик кисти
+	Match Height	Выровнять высоту
+	Match Width	Выровнять ширину
+	Match Width and Height	Выровнять ширину и высоту
+	Metal	Металл
+	Minimum area	Минимальная площадь
+	Mixer: any colour, by hue, saturation and brightness	Микшер: любой цвет по тону, насыщенности и яркости
+	Motion Editor Panel	Панель «Редактор движения»
+	Motion tweens animate a symbol. Convert this artwork to a symbol and create the tween?	Анимация движения анимирует символ. Преобразовать эту графику в символ и создать анимацию?
+	Move In Point	Сдвинуть точку входа
+	Move Out Point	Сдвинуть точку выхода
+	Move array stop	Сдвинуть точку массива
+	Multiple passes	Несколько проходов
+	Neighbouring pixels whose colours differ by less than this are one colour: higher makes fewer shapes	Соседние пиксели, цвета которых различаются меньше этого, считаются одним цветом: больше — меньше фигур
+	New Symbol	Новый символ
+	New Symbol…	Новый символ…
+	New folder above the active layer (several selected layers go into it)	Новая папка над активным слоем (несколько выделенных слоёв попадут в неё)
+	Next Keyframe	Следующий ключевой кадр
+	Nightly: everything is kept in this preview's own profile, apart from AniCraft	Nightly: всё хранится в собственном профиле этой предварительной версии, отдельно от AniCraft
+	No colour effect, Normal blending and no filters	Без цветового эффекта, обычное наложение и без фильтров
+	No instance of this symbol is on the stage at this frame.	На этом кадре на сцене нет экземпляров этого символа.
+	Nothing filled: Paint Inside fills only inside the fill where the loop starts.	Ничего не залито: «Рисовать внутри» заливает только внутри заливки, где начата петля.
+	Nothing filled: Paint Selection fills only inside the selected fills. Select them with the Selection tool first.	Ничего не залито: «Рисовать по выделению» заливает только внутри выделенных заливок. Сначала выделите их инструментом «Выделение».
+	Nothing filled: the loop doesn't enclose an area to fill.	Ничего не залито: петля не охватывает область для заливки.
+	Nothing to redo in this Array session.	В этом сеансе массива нечего повторять.
+	Nothing to undo in this Array session.	В этом сеансе массива нечего отменять.
+	Numerals (0–9)	Цифры (0–9)
+	Off, dragging a box with the Selection tool takes only the objects that are wholly inside it. Shapes drawn without Object Drawing are cut at the box's edges either way.	Если выключено, рамка инструмента «Выделение» захватывает только объекты, целиком попавшие в неё. Фигуры, нарисованные без рисования объектов, в любом случае режутся по краям рамки.
+	Off: each corner has a radius of its own.	Выкл.: у каждого угла свой радиус.
+	Offset Columns	Смещать столбцы
+	Offset Rows	Смещать строки
+	Offset of the value	Смещение значения
+	On change	При изменении
+	On: a part of the oval is closed through its centre and filled. Off: it is an open arc, a line with no fill.	Вкл.: часть овала замыкается через центр и заливается. Выкл.: это открытая дуга — линия без заливки.
+	On: agents connect on port {port}.	Вкл.: агенты подключаются к порту {port}.
+	One frame a row, with its number and label	Один кадр в строке, с номером и меткой
+	One picture every this many frames of the document. 2 animates on twos: half the pictures, each held for two frames	Одна картинка на столько кадров документа. 2 — анимация «по двойкам»: вдвое меньше картинок, каждая держится два кадра
+	One play: {length} of {total}	Одно проигрывание: {length} из {total}
+	One radius for all corners	Один радиус для всех углов
+	Only the frames where a keyframe starts: one per drawn pose	Только кадры, где начинается ключевой кадр: по одному на нарисованную позу
+	Optimize Curves	Оптимизировать кривые
+	Optimize Curves: nothing to remove at this strength ({before} curves)	Оптимизация кривых: при этой силе нечего убирать (кривых: {before})
+	Optimize Curves: {before} curves became {after}	Оптимизация кривых: было кривых {before}, стало {after}
+	Optimize Curves…	Оптимизировать кривые…
+	Out point	Точка выхода
+	Out point · drag to cut the end of the sound	Точка выхода · тяните, чтобы обрезать конец звука
+	Out point: the sound ends {time} in	Точка выхода: звук заканчивается на {time}
+	Output Panel	Панель «Вывод»
+	Oval Primitive	Примитив «Овал»
+	Oval options	Параметры овала
+	Panels hidden: Window › Show Panels brings them back	Панели скрыты: «Окно › Показать панели» возвращает их
+	Panels hidden: {key} brings them back	Панели скрыты: {key} возвращает их
+	Per Segment	Посегментно
+	Picture size	Размер картинки
+	Pictures	Картинки
+	Pin this symbol	Закрепить этот символ
+	PolyStar	Многоугольник
+	Polygon Fill	Заливка многоугольником
+	Previous Keyframe	Предыдущий ключевой кадр
+	Primitive Options	Параметры примитива
+	Properties Panel	Панель «Свойства»
+	Property Distribution	Распределение свойств
+	Property stops	Точки свойств
+	Punctuation and space	Знаки препинания и пробел
+	Put the in and out points back at the sound's start and end	Вернуть точки входа и выхода к началу и концу звука
+	Put the playhead inside a Stream sound, after its first frame	Поставьте указатель воспроизведения внутри звука «Поток», после его первого кадра
+	Quad	Квадратичная
+	Quart	Четвёртой степени
+	Quint	Пятой степени
+	Quit during an Array preview?	Выйти во время предпросмотра массива?
+	Reading frames with ffmpeg. The document changes when it is done.	Чтение кадров через ffmpeg. Документ изменится по завершении.
+	Reading the video with ffmpeg…	Чтение видео через ffmpeg…
+	Reads the file again, or a revised one: the table's values change and everything bound to it follows	Читает файл снова или его новую версию: значения таблицы меняются, и всё связанное с ней следует за ними
+	Rectangle Primitive	Примитив «Прямоугольник»
+	Rectangle options	Параметры прямоугольника
+	Redo Array edit	Повторить правку массива
+	Reference Video	Опорное видео
+	Reference layer for tracing	Опорный слой для обводки
+	Reference video	Опорное видео
+	Relink the reference video (choose the video file)	Заново связать опорное видео (выберите видеофайл)
+	Relink…	Заново связать…
+	Remove Data Bindings	Удалить связи с данными
+	Remove Effects	Удалить эффекты
+	Remove Video	Удалить видео
+	Remove array stop	Удалить точку массива
+	Remove the {property} binding	Удалить связь {property}
+	Remove this stop (or drag it off the bar)	Удалить эту точку (или стащить её с полосы)
+	Removed the change event — {undo} to undo	Событие изменения удалено — {undo}, чтобы отменить
+	Removed the reference video — {undo} to undo	Опорное видео удалено — {undo}, чтобы отменить
+	Removes extra points from selected lines and fill outlines while keeping their shape.	Убирает лишние точки из выделенных линий и контуров заливок, сохраняя форму.
+	Removes this binding: the property is the instance's own again	Удаляет эту связь: свойство снова принадлежит экземпляру
+	Reset Settings	Сбросить настройки
+	Reset Settings to Defaults	Сбросить настройки по умолчанию
+	Reset the remembered Array settings?	Сбросить запомненные параметры массива?
+	Reshape the path with the Subselection tool ({key}): drag its points and handles, double-click it to add a point; the text follows	Меняйте форму траектории инструментом «Частичное выделение» ({key}): тяните её точки и ручки, двойной щелчок добавляет точку; текст следует за ней
+	Reverse Frames	Обратить кадры
+	Reversed frames {from} to {to} — {undo} to undo	Кадры с {from} по {to} обращены — {undo}, чтобы отменить
+	Rotate instances	Поворачивать экземпляры
+	Rough	Грубая
+	Row Spacing (Y)	Интервал строк (Y)
+	Row X Offset	Смещение строки по X
+	Row Y Offset	Смещение строки по Y
+	Row number	Номер строки
+	Row offset Every N	Смещение строки каждые N
+	Runs each time the viewer changes the field's text, on the timeline the field is on. Scripts hear the same event with addEventListener(Event.CHANGE, …).	Выполняется каждый раз, когда зритель меняет текст поля, на шкале времени, где находится поле. Скрипты получают то же событие через addEventListener(Event.CHANGE, …).
+	Save brush as preset	Сохранить кисть как заготовку
+	Save these settings as one of your brushes	Сохранить эти параметры как одну из ваших кистей
+	Scale of the value	Масштаб значения
+	Seconds into the video to begin at	С какой секунды видео начинать
+	Seconds of video to take. 0 takes it to its end	Сколько секунд видео взять. 0 — до конца
+	Select a graphic symbol instance on the stage to choose the frame it starts on.	Выделите на сцене экземпляр графического символа, чтобы выбрать кадр, с которого он начинается.
+	Select a line to turn it into a fill. A fill on its own stays as it is	Выделите линию, чтобы превратить её в заливку. Отдельная заливка остаётся как есть
+	Select one button or movie clip instance on the stage to give it events (a graphic can't have them: set its symbol's Type in Properties). An input text field has a change event.	Выделите на сцене один экземпляр кнопки или клипа, чтобы задать ему события (у графики их не бывает: задайте тип её символа в свойствах). У поля ввода есть событие изменения.
+	Select one symbol instance on the active layer to make an array.	Выделите один экземпляр символа на активном слое, чтобы создать массив.
+	Select one symbol instance to bind to data.	Выделите один экземпляр символа, чтобы связать его с данными.
+	Selected one piece: a fill and its outline, and lines that meet, are separate pieces. Double-click to select the pieces joined to it	Выделена одна часть: заливка и её контур, а также сходящиеся линии — отдельные части. Двойной щелчок выделяет присоединённые к ней части
+	Selection edges hidden	Края выделения скрыты
+	Selection edges shown	Края выделения показаны
+	Set Data Cell	Задать ячейку данных
+	Set Data Table	Задать таблицу данных
+	Set Key Column	Задать ключевой столбец
+	Show Array	Показать массив
+	Show Array Handles	Показать ручки массива
+	Show Panels	Показать панели
+	Shows every row and column (or double-click the table in the list)	Показывает все строки и столбцы (или дважды щёлкните по таблице в списке)
+	Single frame holds the chosen frame; Loop and Play once play on from it	«Один кадр» держит выбранный кадр; «Повтор» и «Проиграть один раз» проигрывают дальше от него
+	Smaller pictures fit more frames in view	Чем меньше картинки, тем больше кадров видно
+	Smooth angle above	Сглаживать углы больше
+	Smooth angle above, degrees	Сглаживать углы больше, градусов
+	Smooth angle below	Сглаживать углы меньше
+	Smooth angle below, degrees	Сглаживать углы меньше, градусов
+	Smoothing strength	Сила сглаживания
+	Smooths only the corners in the ranges of angles that are on; the others keep their place and their handles.	Сглаживает только углы во включённых диапазонах; остальные сохраняют положение и ручки.
+	Smooths the corners at least this open, such as the small bumps along a hand-drawn line.	Сглаживает углы, раскрытые хотя бы на столько, например мелкие бугорки вдоль нарисованной от руки линии.
+	Smooths the corners at least this sharp: a corner's angle is the one between the two lines meeting there, 180° where the outline runs straight through.	Сглаживает углы, острые хотя бы на столько: угол — это угол между двумя сходящимися линиями, 180° там, где контур идёт прямо.
+	Some artwork on this frame is left out: it holds more than AniCraft draws at once. Nothing is lost. Look for symbols nested many times over.	Часть графики на этом кадре пропущена: в ней больше, чем AniCraft рисует за раз. Ничего не потеряно. Ищите символы, вложенные много раз.
+	Space Evenly Horizontally	Распределить равномерно по горизонтали
+	Space Evenly Vertically	Распределить равномерно по вертикали
+	Spacing X	Интервал X
+	Spacing Y	Интервал Y
+	Spatial Array	Пространственный массив
+	Spiral	Спираль
+	Spiral Offset	Смещение спирали
+	Split Audio	Разделить звук
+	Split the sound at frame {frame} — {undo} to undo	Разделить звук на кадре {frame} — {undo}, чтобы отменить
+	Square corners.	Квадратные углы.
+	Square corners; a whole, closed oval with no hole.	Квадратные углы; целый замкнутый овал без отверстия.
+	Stack first copy in front	Первая копия впереди
+	Stage · Array preview	Сцена · предпросмотр массива
+	Stagger	Ступенчатый сдвиг
+	Start X	Начало X
+	Start Y	Начало Y
+	Start angle	Начальный угол
+	Start at	Начать с
+	Start at (seconds)	Начать с (секунды)
+	Stay on this symbol whatever is selected; a pick then goes to its instance at the playhead	Оставаться на этом символе, что бы ни было выделено; выбор тогда относится к его экземпляру на указателе воспроизведения
+	Step	Ступенька
+	Stop reading the video. The document stays as it is	Прекратить чтение видео. Документ остаётся как есть
+	Straighten strength	Сила выпрямления
+	Swatches Panel	Панель «Образцы»
+	Swatches: the web-safe palette, the colours used lately and the document's swatches	Образцы: безопасная веб-палитра, недавние цвета и образцы документа
+	Sweep	Развёртка
+	That is a large document. A reference layer shows the same video without keeping its frames.	Это большой документ. Опорный слой показывает то же видео, не храня его кадры.
+	The ArtCraft Launcher's switch decides whether AI agents may use AniCraft (Settings › AI agents).	Переключатель ArtCraft Launcher решает, могут ли ИИ-агенты пользоваться AniCraft («Настройки › ИИ-агенты»).
+	The HTML export carries these characters' outlines in this field's font, so text a script sets looks the same in every browser. Left out, with a note in the export's report, when the font's licence doesn't allow embedding.	Экспорт в HTML несёт контуры этих символов шрифтом этого поля, поэтому текст, заданный скриптом, выглядит одинаково в любом браузере. Пропускается с пометкой в отчёте экспорта, если лицензия шрифта не разрешает встраивание.
+	The Library folder the new symbol goes into	Папка библиотеки, куда попадёт новый символ
+	The artwork keeps its place and size: the stage changes around it.	Графика сохраняет место и размер: сцена меняется вокруг неё.
+	The characters in this text	Символы в этом тексте
+	The column's number times this	Номер столбца, умноженный на это
+	The current Array preview cannot be applied.	Текущий предпросмотр массива нельзя применить.
+	The effects apply over the keyframe at the playhead, inside the layer's own; a classic or shape tween carries them to the next keyframe's	Эффекты применяются поверх ключевого кадра на указателе воспроизведения, внутри собственных эффектов слоя; классическая анимация или анимация формы переносит их к эффектам следующего ключевого кадра
+	The effects apply to everything the layer draws, on every frame	Эффекты применяются ко всему, что рисует слой, на каждом кадре
+	The file held more than a table keeps; the rest was left out.	В файле больше, чем вмещает таблица; остальное пропущено.
+	The final stop has no outgoing segment.	У последней точки нет исходящего сегмента.
+	The first frame of the span the table is played over	Первый кадр отрезка, на котором проигрывается таблица
+	The frames after these	Кадры после этих
+	The frames before these	Кадры до этих
+	The hole in the middle, as a share of the oval's radius.	Отверстие в середине как доля радиуса овала.
+	The layer stays; it no longer shows a video	Слой остаётся; он больше не показывает видео
+	The layers are now the symbol “{name}” — {undo} to undo	Слои теперь символ «{name}» — {undo}, чтобы отменить
+	The marquee takes objects it touches	Рамка захватывает задетые объекты
+	The pictures' longest edge. A smaller video is never enlarged; smaller pictures make a smaller document	Самая длинная сторона картинок. Видео меньше этого никогда не увеличивается; меньшие картинки дают меньший документ
+	The previous AniCraft Nightly session did not finish normally. The start-up log in Preferences › About says what it did last; no report has been sent.	Предыдущий сеанс AniCraft Nightly завершился ненормально. Журнал запуска в «Настройки › О программе» показывает, что он делал в последний раз; отчёт не отправлялся.
+	The reference video can't be shown: {why}	Опорное видео нельзя показать: {why}
+	The reference video is relinked — {undo} to undo	Опорное видео связано заново — {undo}, чтобы отменить
+	The selected bitmaps become filled shapes, one for each area of colour. Pixels under half opacity stay empty.	Выделенные растры становятся залитыми фигурами, по одной на каждую цветовую область. Пиксели с непрозрачностью меньше половины остаются пустыми.
+	The selected layers differ here; it shows the first one's. A change applies to all of them	Выделенные слои здесь различаются; показано значение первого. Изменение применяется ко всем
+	The sound's in and out points: set them in Edit Envelope	Точки входа и выхода звука: задайте их в «Править огибающую»
+	The source filter sets the number and order of colour stops	Фильтр-источник задаёт число и порядок точек цвета
+	The stage's height, in pixels	Высота сцены, в пикселях
+	The stage's width, in pixels	Ширина сцены, в пикселях
+	The symbol is now layers, without: {what} — {undo} to undo	Символ теперь слои, без: {what} — {undo}, чтобы отменить
+	The video could not be imported: this computer would not start another thread.	Не удалось импортировать видео: этот компьютер не запустил ещё один поток.
+	The video could not be read.	Не удалось прочитать видео.
+	The video could not be read: this computer would not start another thread.	Не удалось прочитать видео: этот компьютер не запустил ещё один поток.
+	The video was longer than one import takes: the rest was left out.	Видео длиннее, чем берёт один импорт: остальное пропущено.
+	The video was not imported: another document was opened while it was being read. Import it again.	Видео не импортировано: во время чтения был открыт другой документ. Импортируйте снова.
+	The video's frames become bitmaps on a new layer, one keyframe each at the document's frame rate, with its sound. They are saved in the document and export with the movie	Кадры видео становятся растрами на новом слое, по ключевому кадру на каждый с частотой кадров документа, вместе со звуком. Они сохраняются в документе и экспортируются с роликом
+	The video's sound goes on a layer of its own as a stream sound, in time with the frames	Звук видео идёт на отдельный слой как потоковый звук, синхронно с кадрами
+	The viewer changed the field's text	Зритель изменил текст поля
+	The whole table, however long it gets	Вся таблица, какой бы длинной она ни была
+	There is no data table yet: import one with File › Import › Import Data Table.	Таблицы данных пока нет: импортируйте её через «Файл › Импорт › Импорт таблицы данных».
+	This file doesn't say how long it is, so it can only come in as frames	Этот файл не сообщает свою длительность, поэтому его можно взять только кадрами
+	This file is missing. Relink it to show the video again.	Этот файл отсутствует. Свяжите его заново, чтобы снова показать видео.
+	This frame is empty on the layer: a keyframe's effects need a keyframe	На слое этот кадр пуст: эффектам ключевого кадра нужен ключевой кадр
+	This keyframe	Этот ключевой кадр
+	This preview build is managed by ArtCraft Launcher; its updates come from there.	Эта предварительная сборка управляется ArtCraft Launcher; обновления приходят оттуда.
+	This symbol has no frames to show.	У этого символа нет кадров для показа.
+	This table has no rows.	В этой таблице нет строк.
+	Tight	Плотно
+	Timeline Animation	Анимация на шкале времени
+	Timeline Animation is available for Linear and Radial Arrays only.	Анимация на шкале времени доступна только для линейных и радиальных массивов.
+	Timeline Panel	Панель «Шкала времени»
+	Tip	Кончик
+	Tools Panel	Панель «Инструменты»
+	Top corners	Верхние углы
+	Top-left corner radius	Радиус левого верхнего угла
+	Top-right corner radius	Радиус правого верхнего угла
+	Trace Bitmap	Трассировать растр
+	Trace Bitmap…	Трассировать растр…
+	Turn on at least one range of angles to smooth.	Включите хотя бы один диапазон углов для сглаживания.
+	Turn the selected raw shapes into a drawing object	Превратить выделенные простые фигуры в объект рисования
+	Turns each selected line into a fill of its outline, in the line's colour, and keeps a fill the shape already has	Превращает каждую выделенную линию в заливку её контура цветом линии и сохраняет заливку, которая уже есть у фигуры
+	Undo Array edit	Отменить правку массива
+	Unfold {filter}	Развернуть {filter}
+	Uppercase (A–Z)	Прописные (A–Z)
+	Use {frames} frames	Использовать {frames} кадров
+	Uses source settings	Использует параметры источника
+	Very Smooth	Очень гладко
+	Very Tight	Очень плотно
+	Video Information	Сведения о видео
+	View Table	Просмотреть таблицу
+	View only the active layer	Показывать только активный слой
+	View only the active layer: hide the other layers' rows here (they stay on the stage). Click again to show every layer	Показывать только активный слой: скрыть здесь строки остальных слоёв (на сцене они остаются). Щёлкните ещё раз, чтобы показать все слои
+	What the binding gives at the playhead (the instance stays as placed when the table or column is missing or has no number)	Что даёт связь на указателе воспроизведения (экземпляр остаётся как размещён, если таблицы или столбца нет или там нет числа)
+	What the span's first frame shows	Что показывает первый кадр отрезка
+	What the span's last frame shows. Before the first plays the table backwards	Что показывает последний кадр отрезка. Значение меньше первого проигрывает таблицу назад
+	Where in the sound each play ends	Где в звуке заканчивается каждое проигрывание
+	Where in the sound each play starts	Где в звуке начинается каждое проигрывание
+	Whether sharp turns in the outlines stay corners or are smoothed	Остаются ли резкие повороты контуров углами или сглаживаются
+	Whole Sound	Весь звук
+	Whole layer	Весь слой
+	Writes what the bindings show as plain keyframes and removes the bindings: every frame looks as it did	Записывает то, что показывают связи, обычными ключевыми кадрами и удаляет связи: каждый кадр выглядит как прежде
+	X Offset	Смещение X
+	Y Offset	Смещение Y
+	cannot read back the nightly Windows identity: {e}	не удаётся прочитать идентификатор Windows для nightly: {e}
+	cannot set the nightly Windows identity: {e}	не удаётся задать идентификатор Windows для nightly: {e}
+	characters	символов
+	for	для
+	no sound	без звука
+	no value	нет значения
+	the native Windows identity did not match the selected nightly channel	собственный идентификатор Windows не совпал с выбранным каналом nightly
+	the window launch identity was already selected	идентификатор запуска окна уже выбран
+	to the end	до конца
+	with sound	со звуком
+	{column} (missing)	{column} (отсутствует)
+	{enter} converts · {esc} cancels	{enter} — преобразовать · {esc} — отмена
+	{family} {direction}	{family} · {direction}
+	{filter} {option}	{filter}: {option}
+	{filter} {parameter}	{filter}: {parameter}
+	{filter} {slot}	{filter}: {slot}
+	{first}–{last} of {total}	{first}–{last} из {total}
+	{frame} is the instance's first frame, from a new keyframe at the playhead.	{frame} — первый кадр экземпляра, из нового ключевого кадра на указателе воспроизведения.
+	{frame} is the instance's first frame.	{frame} — первый кадр экземпляра.
+	{frame}: click to make it the instance's first frame	{frame}: щёлкните, чтобы сделать его первым кадром экземпляра
+	{frame}: the instance's first frame	{frame}: первый кадр экземпляра
+	{from} s to {to} s	с {from} по {to} с
+	{name} (imported)	{name} (импортирован)
+	{name} (keyframe)	{name} (ключевой кадр)
+	{name} (layer)	{name} (слой)
+	{name} is in the Library: {rows} × {columns}. Select an instance and choose Modify › Data › Bind to Data.	{name} в библиотеке: {rows} × {columns}. Выделите экземпляр и выберите «Изменить › Данные › Связать с данными».
+	{name} now has {rows} × {columns}; what is bound to it follows.	В {name} теперь {rows} × {columns}; всё связанное следует за ней.
+	{name}, imported	{name}, импортирован
+	{name}, imported, unsaved changes	{name}, импортирован, есть несохранённые изменения
+	{property} follows {table} · {column}. Change it under Data in Properties. {undo} to undo.	{property} следует за {table} · {column}. Меняйте в разделе «Данные» свойств. {undo} — отменить.
+	{seconds} seconds	{seconds} с
+	{tool} tool selected	Выбран инструмент «{tool}»
+button state	Down	Нажатие
+button state	Up	Вверх
+@plural	Baked the data into {n} new keyframe. {undo} to undo.|Baked the data into {n} new keyframes. {undo} to undo.	Данные запечены в {n} новый ключевой кадр. {undo} — отменить.|Данные запечены в {n} новых ключевых кадра. {undo} — отменить.|Данные запечены в {n} новых ключевых кадров. {undo} — отменить.
+@plural	Converted the tween to {n} keyframe — {undo} to undo|Converted the tween to {n} keyframes — {undo} to undo	Анимация преобразована в {n} ключевой кадр — {undo}, чтобы отменить|Анимация преобразована в {n} ключевых кадра — {undo}, чтобы отменить|Анимация преобразована в {n} ключевых кадров — {undo}, чтобы отменить
+@plural	Deleted {n} layer — {undo} to undo|Deleted {n} layers — {undo} to undo	Удалён {n} слой — {undo}, чтобы отменить|Удалено {n} слоя — {undo}, чтобы отменить|Удалено {n} слоёв — {undo}, чтобы отменить
+@plural	Distributed to {n} keyframe — {undo} to undo|Distributed to {n} keyframes — {undo} to undo	Распределено по {n} ключевому кадру — {undo}, чтобы отменить|Распределено по {n} ключевым кадрам — {undo}, чтобы отменить|Распределено по {n} ключевым кадрам — {undo}, чтобы отменить
+@plural	Drives {n} property|Drives {n} properties	Управляет {n} свойством|Управляет {n} свойствами|Управляет {n} свойствами
+@plural	Left out {n} column with no numbers ({names}).|Left out {n} columns with no numbers ({names}).	Пропущен {n} столбец без чисел ({names}).|Пропущено {n} столбца без чисел ({names}).|Пропущено {n} столбцов без чисел ({names}).
+@plural	Magic Wand: an area of {n} pixel selected.|Magic Wand: an area of {n} pixels selected.	Волшебная палочка: выделена область в {n} пиксель.|Волшебная палочка: выделена область в {n} пикселя.|Волшебная палочка: выделена область в {n} пикселей.
+@plural	Moved {n} layer — {undo} to undo|Moved {n} layers — {undo} to undo	Перемещён {n} слой — {undo}, чтобы отменить|Перемещено {n} слоя — {undo}, чтобы отменить|Перемещено {n} слоёв — {undo}, чтобы отменить
+@plural	Put {n} layer in a new folder — {undo} to undo|Put {n} layers in a new folder — {undo} to undo	{n} слой помещён в новую папку — {undo}, чтобы отменить|{n} слоя помещено в новую папку — {undo}, чтобы отменить|{n} слоёв помещено в новую папку — {undo}, чтобы отменить
+@plural	Removed {n} data binding. {undo} to undo.|Removed {n} data bindings. {undo} to undo.	Удалена {n} связь с данными. {undo} — отменить.|Удалено {n} связи с данными. {undo} — отменить.|Удалено {n} связей с данными. {undo} — отменить.
+@plural	The symbol is now {n} layer in a folder — {undo} to undo|The symbol is now {n} layers in a folder — {undo} to undo	Символ теперь {n} слой в папке — {undo}, чтобы отменить|Символ теперь {n} слоя в папке — {undo}, чтобы отменить|Символ теперь {n} слоёв в папке — {undo}, чтобы отменить
+@plural	The video is longer than one import takes: only the first {n} picture ({secs} s) comes in. Raise the frame step, lower the size, shorten the length, or use a reference layer.|The video is longer than one import takes: only the first {n} pictures ({secs} s) come in. Raise the frame step, lower the size, shorten the length, or use a reference layer.	Видео длиннее, чем берёт один импорт: войдёт только первая {n} картинка ({secs} с). Увеличьте шаг кадров, уменьшите размер, сократите длину или используйте опорный слой.|Видео длиннее, чем берёт один импорт: войдут только первые {n} картинки ({secs} с). Увеличьте шаг кадров, уменьшите размер, сократите длину или используйте опорный слой.|Видео длиннее, чем берёт один импорт: войдут только первые {n} картинок ({secs} с). Увеличьте шаг кадров, уменьшите размер, сократите длину или используйте опорный слой.
+@plural	The video is on a locked guide layer under the layer you are on, for {n} frame. Draw on the layers above it; it is never exported. {undo} to undo.|The video is on a locked guide layer under the layer you are on, for {n} frames. Draw on the layers above it; it is never exported. {undo} to undo.	Видео на заблокированном направляющем слое под текущим слоем, на {n} кадр. Рисуйте на слоях над ним; он никогда не экспортируется. {undo} — отменить.|Видео на заблокированном направляющем слое под текущим слоем, на {n} кадра. Рисуйте на слоях над ним; он никогда не экспортируется. {undo} — отменить.|Видео на заблокированном направляющем слое под текущим слоем, на {n} кадров. Рисуйте на слоях над ним; он никогда не экспортируется. {undo} — отменить.
+@plural	Turned {n} line into a fill. {undo} to undo.|Turned {n} lines into fills. {undo} to undo.	{n} линия превращена в заливку. {undo} — отменить.|{n} линии превращены в заливки. {undo} — отменить.|{n} линий превращены в заливки. {undo} — отменить.
+@plural	Up to {n} picture of {size} from frame {from}, at most {memory} in memory while you edit.|Up to {n} pictures of {size} from frame {from}, at most {memory} in memory while you edit.	До {n} картинки размером {size} с кадра {from}, не больше {memory} в памяти во время правки.|До {n} картинок размером {size} с кадра {from}, не больше {memory} в памяти во время правки.|До {n} картинок размером {size} с кадра {from}, не больше {memory} в памяти во время правки.
+@plural	{n} character embedded in the HTML export|{n} characters embedded in the HTML export	{n} символ встроен в экспорт HTML|{n} символа встроено в экспорт HTML|{n} символов встроено в экспорт HTML
+@plural	{n} column|{n} columns	{n} столбец|{n} столбца|{n} столбцов
+@plural	{n} gradient or bitmap fill stayed where it was: a fill follows a distortion only while the frame's opposite sides are parallel. Move it with the Gradient Transform tool.|{n} gradient or bitmap fills stayed where they were: a fill follows a distortion only while the frame's opposite sides are parallel. Move them with the Gradient Transform tool.	{n} градиентная или растровая заливка осталась на месте: заливка следует искажению, только пока противоположные стороны рамки параллельны. Сдвиньте её инструментом «Трансформация градиента».|{n} градиентные или растровые заливки остались на месте: заливка следует искажению, только пока противоположные стороны рамки параллельны. Сдвиньте их инструментом «Трансформация градиента».|{n} градиентных или растровых заливок остались на месте: заливка следует искажению, только пока противоположные стороны рамки параллельны. Сдвиньте их инструментом «Трансформация градиента».
+@plural	{n} layer|{n} layers	{n} слой|{n} слоя|{n} слоёв
+@plural	{n} layer selected|{n} layers selected	Выделен {n} слой|Выделено {n} слоя|Выделено {n} слоёв
+@plural	{n} layer selected: what you change here is set on it.|{n} layers selected: what you change here is set on all of them.	Выделен {n} слой: изменения здесь применяются к нему.|Выделено {n} слоя: изменения здесь применяются ко всем.|Выделено {n} слоёв: изменения здесь применяются ко всем.
+@plural	{n} picture of {size} from frame {from}, about {memory} in memory while you edit.|{n} pictures of {size} from frame {from}, about {memory} in memory while you edit.	{n} картинка размером {size} с кадра {from}, около {memory} в памяти во время правки.|{n} картинки размером {size} с кадра {from}, около {memory} в памяти во время правки.|{n} картинок размером {size} с кадра {from}, около {memory} в памяти во время правки.
+@plural	{n} shape was too complex to cut along the selection, so all of it is selected.|{n} shapes were too complex to cut along the selection, so all of each is selected.	{n} фигура слишком сложна, чтобы резать её по выделению, поэтому она выделена целиком.|{n} фигуры слишком сложны, чтобы резать их по выделению, поэтому каждая выделена целиком.|{n} фигур слишком сложны, чтобы резать их по выделению, поэтому каждая выделена целиком.
+@plural	{n} video frame is on a new layer from frame {from}, with its sound on the layer below. {undo} to undo.|{n} video frames are on a new layer from frame {from}, with their sound on the layer below. {undo} to undo.	{n} кадр видео на новом слое с кадра {from}, его звук — на слое ниже. {undo} — отменить.|{n} кадра видео на новом слое с кадра {from}, их звук — на слое ниже. {undo} — отменить.|{n} кадров видео на новом слое с кадра {from}, их звук — на слое ниже. {undo} — отменить.
+@plural	{n} video frame is on a new layer from frame {from}. {undo} to undo.|{n} video frames are on a new layer from frame {from}. {undo} to undo.	{n} кадр видео на новом слое с кадра {from}. {undo} — отменить.|{n} кадра видео на новом слое с кадра {from}. {undo} — отменить.|{n} кадров видео на новом слое с кадра {from}. {undo} — отменить.
